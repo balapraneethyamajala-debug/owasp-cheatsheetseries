@@ -3,7 +3,7 @@
 [![OWASP Flagship](https://img.shields.io/badge/owasp-flagship%20project-48A646.svg)](https://www.owasp.org/index.php/OWASP_Project_Inventory#tab=Flagship_Projects)
 [![Creative Commons License](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/ "CC BY-SA 4.0")
 
-Welcome to the official repository for the Open Web Application Security Project® (OWASP) Cheat Sheet Series project. The project focuses on providing good security practices for builders in order to secure their applications.
+Welcome to the official repository for the Open Web Application Security Project® (OWASP) Cheat Sheet Series project, The project focuses on providing good security practices for builders in order to secure their applications.
 
 In order to read the cheat sheets and **reference** them, use the project's [official website](https://cheatsheetseries.owasp.org). The project details can be viewed on the [OWASP main website](https://owasp.org/www-project-cheat-sheets/) without the cheat sheets.
 
@@ -29,7 +29,7 @@ Feel free to ask questions, suggest ideas, or share your best recipes.
 
 We are actively inviting new contributors! To start, please read the [contribution guide](CONTRIBUTING.md).
 
-This project is only possible thanks to the work of many dedicated volunteers. Everyone is encouraged to help in ways large and small. Here are a few ways you can help:
+This project is only possible thanks to the work of many dedicated volunteers, Everyone is encouraged to help in ways large and small. Here are a few ways you can help.
 
 - Read the current content and help us fix any spelling mistakes or grammatical errors.
 - Choose an existing [issue](https://github.com/OWASP/CheatSheetSeries/issues) on GitHub and submit a pull request to fix it.
@@ -46,10 +46,11 @@ This [link](https://cheatsheetseries.owasp.org/bundle.zip) allows you to downloa
 
 ## Special thanks
 
-A special thank you to the following people for their help provided during the migration:
+A special thanks to follow the people for their help provided during the migration:
 
 - [Dominique Righetto](https://github.com/righettod): For his special leadership and guidance.
 - [Elie Saad](https://github.com/ThunderSon): For valuable help in updating the OWASP Wiki links for all the migrated cheat sheets and for years of leadership and other project support.
 - [Jakub Maćkowski](https://github.com/mackowski): For valuable help in updating the OWASP Wiki links for all the migrated cheat sheets.
 
-Open Web Application Security Project and OWASP are registered trademarks of the OWASP Foundation, Inc.
+Open Web Application Security Project and OWASP are registered trademarks of the OWASP Foundation Inc.
+Avoid using innerHTML in JavaScript when handling user input, as it can lead to Cross-Site Scripting (XSS) vulnerabilities, Instead use textContent or safe DOM APIs.
